@@ -2,3 +2,11 @@
 node_modules
 .tmp
 npm-debug.log
+
+*.zip
+/ex_ai_applied-ai-building-nlp-apps-with-hugging-face-transformers-4024006-main
+/Ex_ai_Files_Applied_AI_Getting_Started
+/Ex_ai_Files_Deep_Learning_Getting_Started
+/Ex_ai_Files_Natural_Language_Processing_Speech_Text
+/ex_ai_gentic-ai-for-developers-concepts-and-applications-for-enterprises-3913172-main
+/recurrent-neural-networks-2478142-main

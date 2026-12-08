@@ -1,9 +1,12 @@
 {
+  "name": "Python 3",
+  // Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+  "image": "mcr.microsoft.com/devcontainers/python:3-3.10-bookworm",
   "customizations": {
     "codespaces": {
       "openFiles": [
         "README.md"
-      ] 
+      ]
     },
     "vscode": {
       // Set *default* container specific settings.json values on container create.
@@ -22,7 +25,7 @@
   // Update welcome text and set terminal prompt to '$ '
   "onCreateCommand": "echo PS1='\"$ \"' >> ~/.bashrc",
   // Pull all branches
-  "postAttachCommand": "git pull --all",
+  //"postAttachCommand": "git pull --all",
   //Install all python dependencies
   "postCreateCommand": "sh .devcontainer/startup.sh"
 }

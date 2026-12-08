@@ -1,5 +1,47 @@
 # Specify Python package requirements for your project here (e.g., Mako==1.1.1). If your project doesn't require these, you can leave this file unchanged or delete it.
 pandas==2.2.3
 tensorflow==2.19.0
+torch==2.2.2
+transformers==4.40.2
+tf-keras
+sentencepiece==0.2.0
+evaluate==0.4.4
+rouge_score==0.1.2
 scikit-learn==1.6.1
 matplotlib==3.10.3
+nbformat==5.7.3
+ipykernel==6.22.0
+gensim==4.3.3
+nltk==3.9.1
+spacy==3.8.16
+tiktoken==0.8.0
+llama-index-core==0.12.*
+llama-index-llms-ollama==0.4.*
+llama-index-embeddings-ollama==0.4.*
+
+
+# LlamaIndex HuggingFace integrations (need llama-index-core >= 0.12)
+#llama-index-core==0.12.*
+llama-index-llms-huggingface==0.4.*
+llama-index-embeddings-huggingface==0.4.*
+
+# Core ML stack
+#transformers==4.44.2
+#torch==2.2.2
+sentence-transformers==3.0.1
+accelerate==0.33.0
+einops==0.6.1
+
+
+#React agent
+#tenacity==9.0.0
+#langchain==0.3.12
+#langchain-openai==0.2.12
+#langchain-ollama==0.3.1
+#langchain_community==0.3.12
+#langgraph==0.2.59
+#pysqlite3-binary==0.5.4
+#langchain_chroma==0.1.4
+#pandas==2.2.3
+#pypdf==5.1.0
+#nbformat==5.10.4
